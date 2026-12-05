@@ -1,5 +1,5 @@
 {% set name = "ansys-api-discovery" %}
-{% set version = "1.2.22" %}
+{% set version = "1.2.23" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ansys_api_discovery-{{ version }}.tar.gz
-  sha256: f345c7d86b71b4affc0bbfd33cea3011105f53bf1c9902f9e14cca6a6699405f
+  sha256: 286b0f7ee7e746b8c497d9d1a5be9d2915ea2938b8e42f746666927054cf67da
 
 build:
   noarch: python
