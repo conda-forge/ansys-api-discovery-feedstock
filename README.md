@@ -190,7 +190,5 @@ Feedstock Maintainers
 =====================
 
 * [@RobPasMue](https://github.com/RobPasMue/)
-
-
-<!-- dummy commit to enable rerendering -->
+* [@jacobrkerstetter](https://github.com/jacobrkerstetter/)
 
