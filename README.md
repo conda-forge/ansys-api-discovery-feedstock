@@ -190,4 +190,5 @@ Feedstock Maintainers
 =====================
 
 * [@RobPasMue](https://github.com/RobPasMue/)
+* [@jacobrkerstetter](https://github.com/jacobrkerstetter/)
 
